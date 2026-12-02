@@ -1,0 +1,21 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Programa de consola que crea versos con IA para mundos imaginarios y los convierte en audio.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "versos",
+    "ia",
+    "voz",
+    "groq",
+    "consola"
+  ],
+  "author": "Tomás Cardona Hincapié",
+  "license": "ISC",
+  "dependencies": {
+    "object-hash": "^3.0.0"
+  }
+}
